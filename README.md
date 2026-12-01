@@ -70,6 +70,10 @@ Some people will see it on a phone first. Design the phone layout on its own ins
 
 Then hand it to a friend and watch them use it without saying anything. Wherever they hesitate is where it's confusing. Cut anything that feels too complex or looks AI-made, even if it took you hours.
 
+## Skills
+
+The [`skills`](skills) folder has Claude skills that walk you through this guide: [`site-concept`](skills/site-concept/SKILL.md) for steps 1 to 3, [`site-build`](skills/site-build/SKILL.md) for 4 to 7 and [`site-review`](skills/site-review/SKILL.md) for 8. Copy them into `.claude/skills/` in your project.
+
 ## Working with Claude
 
 Use Claude to help you build it, but the creative part is still on you. It can write the code and run the renders. The idea, the feeling and knowing when something's off have to come from you.
