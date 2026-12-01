@@ -5,7 +5,7 @@
 Before you open any tool, picture the site. What's the first thing someone sees, and how should it make them feel?
 
 - Collect references from sites, games, films and photos you like. Screenshot everything, then look for what they have in common.
-- Choose a style. Cartoon Style, photoreal, flat and minimal, hand-drawn: pick one that fits the feeling and stick with it.
+- Choose a style. Toon-shaded, photoreal, flat and minimal, hand-drawn: pick one main style that fits the feeling. A second style can add texture if you keep it small, like ASCII art in the background or on a few details. Use one main look and one accent.
 - Make a few mood images with an image model, or sketch on paper. They don't need to be good. They just need to show the feeling.
 - Decide what someone sees and feels in the first second. If that moment is weak, a lot of people won't stay for the rest.
 - Figure out what you'll need before you build and make a list of those items. That might be images, Blender models, video clips, fonts, icons.
