@@ -1,5 +1,19 @@
 # Make a site worth exploring
 
+Here are some sites I made. Click any of them to watch the full video.
+
+**Haskap**, a landing page you scroll through
+
+[![Scrolling through a dark landing page](media/scroll-preview.webp)](media/scroll-site.mp4)
+
+**My portfolio**, a room you click around in
+
+[![Clicking around a toon-shaded room at night](media/room-preview.webp)](media/room-site.mp4)
+
+**HeyTea**, a remake of a drink shop site
+
+[![Switching drinks and opening the order panel on a drink shop site](media/heytea-preview.webp)](media/heytea.mp4)
+
 ## 1. Visualize it first
 
 Before you open any tool, picture the site. What's the first thing someone sees, and how should it make them feel?
@@ -20,11 +34,7 @@ The site should be intuitive. People should know where to go without being told.
 
 **Scroll** works like a story. Each section follows the last, and the page can change as you go, with text fading in and the background shifting behind it. It's good when you have something to explain in order.
 
-[![Scrolling through a dark landing page](media/scroll-preview.webp)](media/scroll-site.mp4)
-
 **Click** works like a game. People see everything at once and open things in any order. It's good when you want people to poke around.
-
-[![Clicking around a toon-shaded room at night](media/room-preview.webp)](media/room-site.mp4)
 
 Pick one way to move and commit to it.
 
@@ -45,8 +55,6 @@ Small motion goes a long way. Something drifting in the background or a hover th
 ## 6. Make every action answer
 
 Hovering, clicking and scrolling should all get an instant response. If nothing happens for half a second, people assume it's broken.
-
-[![Switching drinks and opening the order panel on a drink shop site](media/heytea-preview.webp)](media/heytea.mp4)
 
 Add small rewards for people who poke around, like something that moves when you click it. And always give them a way back, with Esc, a back button or a close icon.
 
